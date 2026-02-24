@@ -1,0 +1,888 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-02-08T03:19:10-0500",
+    "kicad_version": "9.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/6127e733-3ec0-48e6-87c3-67e6a4ebd9df",
+            "violations": [
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Label 'USB.CC1'",
+                            "pos": {
+                                "x": 0.9017,
+                                "y": 0.2921
+                            },
+                            "uuid": "2abe9e6f-2168-48ba-a87b-06a60786b640"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Netclass USB_DIFF is not defined",
+                    "items": [
+                        {
+                            "description": "Directive Label [Net Class USB_DIFF]",
+                            "pos": {
+                                "x": 0.9144,
+                                "y": 0.4572
+                            },
+                            "uuid": "20dacfc5-f753-4b6a-ad75-2cf558743ae1"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "undefined_netclass"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR013 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 0.9271,
+                                "y": 0.9652
+                            },
+                            "uuid": "113f49a7-2c0b-49a1-a79f-ff9ea74cf2d1"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Hierarchical label \"UART_TRG{TX, RX}\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'UART_TRG{TX, RX}'",
+                            "pos": {
+                                "x": 0.6604,
+                                "y": 1.2319
+                            },
+                            "uuid": "03da3dcc-70a8-492b-ba98-a979b466151e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Label 'UART_TRG.RX'",
+                            "pos": {
+                                "x": 0.8509,
+                                "y": 1.1811
+                            },
+                            "uuid": "b1e0411a-78e9-44b4-ab51-e215bcf20482"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Hierarchical label \"SWD_TRG{~{RESET}, SWDIO, SWDCLK}\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'SWD_TRG{~{RESET}, SWDIO, SWDCLK}'",
+                            "pos": {
+                                "x": 0.6604,
+                                "y": 1.3081
+                            },
+                            "uuid": "b4aa6668-a178-4696-9687-23f030616d2e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Label 'UART_TRG.TX'",
+                            "pos": {
+                                "x": 0.8509,
+                                "y": 1.2065
+                            },
+                            "uuid": "a0c3fde0-93b7-461e-ad15-e5645f33e62a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Label 'SWD_TRG.~{RESET}'",
+                            "pos": {
+                                "x": 0.8509,
+                                "y": 1.2319
+                            },
+                            "uuid": "6847d8ef-e7c8-4ae0-b372-c74a0ea5b523"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Wires not connected to anything",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0635 mm",
+                            "pos": {
+                                "x": 1.3843,
+                                "y": 0.6096
+                            },
+                            "uuid": "22aeb130-a657-47be-b4ce-ebd0ff6635c5"
+                        },
+                        {
+                            "description": "Horizontal Wire, length 0.1524 mm",
+                            "pos": {
+                                "x": 1.4478,
+                                "y": 0.6096
+                            },
+                            "uuid": "b8614b34-7953-49ee-b8eb-a6e38c601e4e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "wire_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Label 'SWD_TRG.SWDIO'",
+                            "pos": {
+                                "x": 0.8509,
+                                "y": 1.2573
+                            },
+                            "uuid": "b6483f12-2cfb-4063-847e-d4a645921217"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Wires not connected to anything",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0635 mm",
+                            "pos": {
+                                "x": 1.3843,
+                                "y": 0.6604
+                            },
+                            "uuid": "1bd1a7f7-62c3-4e6d-9334-7cc98944fba3"
+                        },
+                        {
+                            "description": "Horizontal Wire, length 0.1524 mm",
+                            "pos": {
+                                "x": 1.4478,
+                                "y": 0.6604
+                            },
+                            "uuid": "e9866ae4-f4d6-4d0c-b9eb-99334d4571d6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "wire_dangling"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Label 'SWD_TRG.SWDCLK'",
+                            "pos": {
+                                "x": 0.8509,
+                                "y": 1.2827
+                            },
+                            "uuid": "04e06066-266b-47e0-8e3c-dafca8893275"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Netclass USB_DIFF is not defined",
+                    "items": [
+                        {
+                            "description": "Directive Label [Net Class USB_DIFF]",
+                            "pos": {
+                                "x": 1.5875,
+                                "y": 0.4572
+                            },
+                            "uuid": "f8ad1a9e-c2e9-4227-a9d6-78b28384377f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "undefined_netclass"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR03 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 0.9525,
+                                "y": 1.3589
+                            },
+                            "uuid": "f53717a5-8621-42e8-895f-bc57caf9c2e6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR029 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 1.7526,
+                                "y": 0.2413
+                            },
+                            "uuid": "c8c9dc39-1978-4d2f-9250-4151111f7f94"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Wires not connected to anything",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.2794 mm",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 0.6096
+                            },
+                            "uuid": "c97c5855-0537-4fc7-b6e5-fe32c163c8c1"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "wire_dangling"
+                },
+                {
+                    "description": "Wires not connected to anything",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.1778 mm",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 0.635
+                            },
+                            "uuid": "1971a27f-e89f-4f6b-9d23-0d39c8d182ae"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "wire_dangling"
+                },
+                {
+                    "description": "Wires not connected to anything",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0889 mm",
+                            "pos": {
+                                "x": 2.1209,
+                                "y": 0.7112
+                            },
+                            "uuid": "431b1a59-ad8f-4ab0-89d7-e0e2d8a6a82d"
+                        },
+                        {
+                            "description": "Vertical Wire, length 0.0508 mm",
+                            "pos": {
+                                "x": 2.1209,
+                                "y": 0.6604
+                            },
+                            "uuid": "9f3d016e-bd42-4e12-9b8b-ec5edc041286"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "wire_dangling"
+                },
+                {
+                    "description": "Wires not connected to anything",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0635 mm",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 1.1303
+                            },
+                            "uuid": "a83991c9-0a7d-4f2b-9a2f-4f75178e9194"
+                        },
+                        {
+                            "description": "Horizontal Wire, length 0.0381 mm",
+                            "pos": {
+                                "x": 2.1463,
+                                "y": 1.1938
+                            },
+                            "uuid": "f5a7d5d6-4ea9-40fb-8c33-a012c81e693e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "wire_dangling"
+                },
+                {
+                    "description": "Wires not connected to anything",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0889 mm",
+                            "pos": {
+                                "x": 2.1209,
+                                "y": 1.1557
+                            },
+                            "uuid": "e65a7c9e-ead9-4191-a7b2-ede6329162cb"
+                        },
+                        {
+                            "description": "Horizontal Wire, length 0.0127 mm",
+                            "pos": {
+                                "x": 2.1209,
+                                "y": 1.2446
+                            },
+                            "uuid": "beaf093e-4b13-4a06-9392-6c80c4fa75d6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "wire_dangling"
+                },
+                {
+                    "description": "Wires not connected to anything",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0889 mm",
+                            "pos": {
+                                "x": 2.1336,
+                                "y": 1.1811
+                            },
+                            "uuid": "09db9b74-2683-474e-abfc-8f1c9d32eb95"
+                        },
+                        {
+                            "description": "Horizontal Wire, length 0.0127 mm",
+                            "pos": {
+                                "x": 2.1463,
+                                "y": 1.27
+                            },
+                            "uuid": "3afec7e4-4b6f-4656-a09c-3b72b1adaefb"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "wire_dangling"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol J8 Pin 1 [VCC, Power input, Line]",
+                            "pos": {
+                                "x": 2.2479,
+                                "y": 1.143
+                            },
+                            "uuid": "d2c5c84b-7761-48f3-8ceb-6134a2022f63"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Label not connected to anything",
+                    "items": [
+                        {
+                            "description": "Label 'USB.CC1'",
+                            "pos": {
+                                "x": 2.5654,
+                                "y": 0.3302
+                            },
+                            "uuid": "b4cf6668-13be-47cb-bc64-9ba249738f59"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Hierarchical label \"USB{VBUS, CC1, CC2}\" in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'USB{VBUS, CC1, CC2}'",
+                            "pos": {
+                                "x": 2.6035,
+                                "y": 0.2794
+                            },
+                            "uuid": "351955dd-5e99-40b9-a316-5b1a71ef854c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'marbastlib-various'.",
+                    "items": [
+                        {
+                            "description": "Symbol J3 [USB_C_Receptacle_USB2.0_16P]",
+                            "pos": {
+                                "x": 0.7493,
+                                "y": 0.3937
+                            },
+                            "uuid": "a0dbcd30-1ef9-4507-8d8c-6396d1a9c85c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0640 mm",
+                            "pos": {
+                                "x": 0.95201,
+                                "y": 0.4191
+                            },
+                            "uuid": "156d9df0-ec44-4b1f-a334-f0da3c413f69"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0503 mm",
+                            "pos": {
+                                "x": 0.9017,
+                                "y": 0.4191
+                            },
+                            "uuid": "5fb8fe39-bad5-4ef2-bce9-d57743a372f9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0508 mm",
+                            "pos": {
+                                "x": 0.95201,
+                                "y": 0.4699
+                            },
+                            "uuid": "115c7a8e-4dc4-42dd-b1ad-56e2468d2b67"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "Symbol pin or wire end off connection grid",
+                    "items": [
+                        {
+                            "description": "Symbol TP7 Pin 1 [1, Passive, Line]",
+                            "pos": {
+                                "x": 0.95201,
+                                "y": 0.4699
+                            },
+                            "uuid": "94f9e3d7-6a3a-4853-82b2-3e3673c47a5e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "endpoint_off_grid"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'hlord2000-Device'",
+                    "items": [
+                        {
+                            "description": "Symbol Y2 [Crystal_GND24_Small_EZRoute]",
+                            "pos": {
+                                "x": 1.4478,
+                                "y": 0.635
+                            },
+                            "uuid": "986f9885-366b-40f1-939b-474cda9de7b6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Pins of type Unspecified and Passive are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U5 Pin 13 [D+, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.6002,
+                                "y": 0.4826
+                            },
+                            "uuid": "6eab10b7-9c8a-41f9-89f6-e936d91ffe5a"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 4 [IO3, Passive, Line]",
+                            "pos": {
+                                "x": 1.016,
+                                "y": 0.4191
+                            },
+                            "uuid": "704fbc18-539c-47d4-b44a-375ffa83d6ac"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Passive are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U5 Pin 12 [D-, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.6002,
+                                "y": 0.508
+                            },
+                            "uuid": "5b144ca0-6d92-468e-9232-7850b48d8125"
+                        },
+                        {
+                            "description": "Symbol U3 Pin 2 [IO2, Passive, Line]",
+                            "pos": {
+                                "x": 1.016,
+                                "y": 0.3937
+                            },
+                            "uuid": "b8e3821a-5600-46d7-a148-e24ed825d4b8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Power input are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U5 Pin 10 [VBUS, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.8034,
+                                "y": 0.3556
+                            },
+                            "uuid": "135e39b6-ae85-4bfa-8682-7c0ba713a237"
+                        },
+                        {
+                            "description": "Symbol #PWR029 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 1.7526,
+                                "y": 0.2413
+                            },
+                            "uuid": "c8c9dc39-1978-4d2f-9250-4151111f7f94"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Passive are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U5 Hidden pin 30 [VDD, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.8542,
+                                "y": 0.3556
+                            },
+                            "uuid": "0c492ae2-e8b9-4c68-bf1d-cc74a153032d"
+                        },
+                        {
+                            "description": "Symbol C10 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 1.9812,
+                                "y": 0.2413
+                            },
+                            "uuid": "3b19464c-8942-4d12-a510-3f60ccc5cf80"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Passive are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U5 Hidden pin 40 [VDD, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.8542,
+                                "y": 0.3556
+                            },
+                            "uuid": "4f05f7d9-1d01-41d3-bebd-dbfbea60d822"
+                        },
+                        {
+                            "description": "Symbol C10 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 1.9812,
+                                "y": 0.2413
+                            },
+                            "uuid": "3b19464c-8942-4d12-a510-3f60ccc5cf80"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Passive are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U5 Pin 18 [VDD, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.8542,
+                                "y": 0.3556
+                            },
+                            "uuid": "7453a644-44c1-47e6-88f7-440840b0ec9c"
+                        },
+                        {
+                            "description": "Symbol C10 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 1.9812,
+                                "y": 0.2413
+                            },
+                            "uuid": "3b19464c-8942-4d12-a510-3f60ccc5cf80"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Passive are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U5 Hidden pin 8 [VDD, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.8542,
+                                "y": 0.3556
+                            },
+                            "uuid": "fe8f147d-2c6e-49c2-be53-11cbb0db479a"
+                        },
+                        {
+                            "description": "Symbol C10 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 1.9812,
+                                "y": 0.2413
+                            },
+                            "uuid": "3b19464c-8942-4d12-a510-3f60ccc5cf80"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Bidirectional are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U5 Pin 32 [P0.02/AIN0, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.6002,
+                                "y": 1.0668
+                            },
+                            "uuid": "5d6c9af9-1aed-44c9-ab3c-e754621bac54"
+                        },
+                        {
+                            "description": "Symbol U6 Pin 7 [A6, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.0541,
+                                "y": 1.2827
+                            },
+                            "uuid": "d34d96fe-b49e-4fda-89ff-db309ec6ef2c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Unspecified are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U5 Pin 9 [VDDH, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.9304,
+                                "y": 0.3556
+                            },
+                            "uuid": "7ac131e4-22ef-411f-bdca-0209ee617111"
+                        },
+                        {
+                            "description": "Symbol U5 Pin 10 [VBUS, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.8034,
+                                "y": 0.3556
+                            },
+                            "uuid": "135e39b6-ae85-4bfa-8682-7c0ba713a237"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Bidirectional are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U5 Pin 33 [P0.28/AIN4, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.6002,
+                                "y": 1.27
+                            },
+                            "uuid": "6f512c33-de17-4657-a0aa-8a5d1508e70d"
+                        },
+                        {
+                            "description": "Symbol U6 Pin 6 [A5, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.0541,
+                                "y": 1.2573
+                            },
+                            "uuid": "757369c3-2a5a-4c01-b954-bf8aabb1ddc2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Passive are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U5 Pin 34 [P0.29/AIN5, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.6002,
+                                "y": 1.2954
+                            },
+                            "uuid": "d67258b6-e660-4c52-8c5c-2f779df0d2d9"
+                        },
+                        {
+                            "description": "Symbol R8 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 1.3843,
+                                "y": 1.2319
+                            },
+                            "uuid": "6f4ea3ab-a2ba-4a06-b261-d7fcb0726958"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Bidirectional are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U5 Pin 35 [P0.30/AIN6, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.6002,
+                                "y": 1.3208
+                            },
+                            "uuid": "6cd56cc4-74a2-41f1-a5e9-35edb1896898"
+                        },
+                        {
+                            "description": "Symbol U6 Pin 4 [A3, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.0541,
+                                "y": 1.2065
+                            },
+                            "uuid": "409f62a7-3e7d-486e-b69f-1d35ce5824e9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'nordic-lib-kicad-nrf52'",
+                    "items": [
+                        {
+                            "description": "Symbol U5 [nRF52833-QDXX]",
+                            "pos": {
+                                "x": 1.8542,
+                                "y": 0.9398
+                            },
+                            "uuid": "4581220c-6b80-44a1-b3fe-f22780e7b12e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Pins of type Unspecified and Bidirectional are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U5 Pin 36 [P0.31/AIN7, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.6002,
+                                "y": 1.3462
+                            },
+                            "uuid": "303b6aad-ce8f-4bb7-983c-0a1c56e9226e"
+                        },
+                        {
+                            "description": "Symbol U6 Pin 3 [A2, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.0541,
+                                "y": 1.1811
+                            },
+                            "uuid": "e12af9fd-92dc-4455-8f65-f0f8750b725f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Power input are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U5 Hidden pin 25 [VSS_PA, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.8542,
+                                "y": 1.524
+                            },
+                            "uuid": "7c03ef67-ee79-4a05-b855-9f425967af7f"
+                        },
+                        {
+                            "description": "Symbol #PWR047 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 1.8542,
+                                "y": 1.524
+                            },
+                            "uuid": "ffa8abce-8f89-4d7c-aa0b-523af6998278"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Power input are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U5 Hidden pin 37 [VSS, Unspecified, Line]",
+                            "pos": {
+                                "x": 1.8542,
+                                "y": 1.524
+                            },
+                            "uuid": "d25793e2-4eac-4cc2-b70f-7ddceea898c8"
+                        },
+                        {
+                            "description": "Symbol #PWR047 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 1.8542,
+                                "y": 1.524
+                            },
+                            "uuid": "ffa8abce-8f89-4d7c-aa0b-523af6998278"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'LordsBoards-Graphic'",
+                    "items": [
+                        {
+                            "description": "Symbol #SYM5 [LordsBoardsLogo]",
+                            "pos": {
+                                "x": 1.8542,
+                                "y": 1.7272
+                            },
+                            "uuid": "e8fe4d31-f12f-4118-9f7c-b29ab7d61799"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                }
+            ]
+        }
+    ],
+    "source": "Debugger.kicad_sch"
+}

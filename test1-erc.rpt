@@ -1,0 +1,257 @@
+ERC report (2026-02-08T04:57:21-0500, Encoding UTF8)
+
+***** Sheet /
+[pin_not_connected]: Pin not connected
+    ; error
+    @(-3.81 mm, 57.15 mm): Symbol S2 Pin 1 [1, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(6.35 mm, 57.15 mm): Symbol S2 Pin 2 [2, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(1.27 mm, 59.69 mm): Symbol U4 Pin 16 [VCC, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(1.27 mm, 59.69 mm): Symbol U4 Pin 16 [VCC, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(21.59 mm, 57.15 mm): Symbol S1 Pin 1 [1, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(31.75 mm, 57.15 mm): Symbol S1 Pin 2 [2, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(-11.43 mm, 67.31 mm): Symbol U4 Pin 15 [A, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(-11.43 mm, 67.31 mm): Symbol U4 Pin 15 [A, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(13.97 mm, 67.31 mm): Symbol U4 Pin 3 [QA, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(-11.43 mm, 69.85 mm): Symbol U4 Pin 1 [B, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(-11.43 mm, 69.85 mm): Symbol U4 Pin 1 [B, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(13.97 mm, 69.85 mm): Symbol U4 Pin 2 [QB, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(-11.43 mm, 72.39 mm): Symbol U4 Pin 10 [C, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(-11.43 mm, 72.39 mm): Symbol U4 Pin 10 [C, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(13.97 mm, 72.39 mm): Symbol U4 Pin 6 [QC, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(-11.43 mm, 74.93 mm): Symbol U4 Pin 9 [D, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(-11.43 mm, 74.93 mm): Symbol U4 Pin 9 [D, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(13.97 mm, 74.93 mm): Symbol U4 Pin 7 [QD, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(19.05 mm, 77.47 mm): Symbol U3 Pin 1 [Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(19.05 mm, 77.47 mm): Symbol U3 Pin 1 [Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(-11.43 mm, 80.01 mm): Symbol U4 Pin 11 [~{LOAD}, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(-11.43 mm, 80.01 mm): Symbol U4 Pin 11 [~{LOAD}, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(13.97 mm, 80.01 mm): Symbol U4 Pin 12 [~{CO}, Output, Line]
+[missing_power_pin]: Symbol U3 has input power pins in units [ G ] that are not placed.
+    ; error
+    @(26.67 mm, 77.47 mm): Symbol U3 [74HC14]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(34.29 mm, 77.47 mm): Symbol U3 Pin 2 [Output, Inverted]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(-11.43 mm, 85.09 mm): Symbol U4 Pin 5 [UP, Input, Clock]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(-11.43 mm, 85.09 mm): Symbol U4 Pin 5 [UP, Input, Clock]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(13.97 mm, 85.09 mm): Symbol U4 Pin 13 [~{BO}, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(-11.43 mm, 87.63 mm): Symbol U4 Pin 4 [DOWN, Input, Clock]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(-11.43 mm, 87.63 mm): Symbol U4 Pin 4 [DOWN, Input, Clock]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(44.45 mm, 77.47 mm): Symbol U2 Pin 1 [Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(44.45 mm, 77.47 mm): Symbol U2 Pin 1 [Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(-11.43 mm, 90.17 mm): Symbol U4 Pin 14 [CLR, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(-11.43 mm, 90.17 mm): Symbol U4 Pin 14 [CLR, Input, Line]
+[missing_power_pin]: Symbol U2 has input power pins in units [ G ] that are not placed.
+    ; error
+    @(52.07 mm, 77.47 mm): Symbol U2 [74HC14]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(52.07 mm, 80.01 mm): Symbol U5 Pin 16 [VCC, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(52.07 mm, 80.01 mm): Symbol U5 Pin 16 [VCC, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(39.37 mm, 87.63 mm): Symbol U5 Pin 15 [A, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(39.37 mm, 87.63 mm): Symbol U5 Pin 15 [A, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(1.27 mm, 97.79 mm): Symbol U4 Pin 8 [GND, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(1.27 mm, 97.79 mm): Symbol U4 Pin 8 [GND, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(39.37 mm, 90.17 mm): Symbol U5 Pin 1 [B, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(39.37 mm, 90.17 mm): Symbol U5 Pin 1 [B, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(39.37 mm, 92.71 mm): Symbol U5 Pin 10 [C, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(39.37 mm, 92.71 mm): Symbol U5 Pin 10 [C, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(90.17 mm, 49.53 mm): Symbol U1 Pin 7 [a, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(90.17 mm, 49.53 mm): Symbol U1 Pin 7 [a, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(39.37 mm, 95.25 mm): Symbol U5 Pin 9 [D, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(39.37 mm, 95.25 mm): Symbol U5 Pin 9 [D, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(90.17 mm, 52.07 mm): Symbol U1 Pin 6 [b, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(90.17 mm, 52.07 mm): Symbol U1 Pin 6 [b, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(90.17 mm, 54.61 mm): Symbol U1 Pin 4 [c, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(90.17 mm, 54.61 mm): Symbol U1 Pin 4 [c, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(90.17 mm, 57.15 mm): Symbol U1 Pin 1 [d, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(90.17 mm, 57.15 mm): Symbol U1 Pin 1 [d, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(39.37 mm, 100.33 mm): Symbol U5 Pin 11 [~{LOAD}, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(39.37 mm, 100.33 mm): Symbol U5 Pin 11 [~{LOAD}, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(90.17 mm, 59.69 mm): Symbol U1 Pin 3 [e, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(90.17 mm, 59.69 mm): Symbol U1 Pin 3 [e, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(64.77 mm, 87.63 mm): Symbol U5 Pin 3 [QA, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(90.17 mm, 62.23 mm): Symbol U1 Pin 8 [f, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(90.17 mm, 62.23 mm): Symbol U1 Pin 8 [f, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(90.17 mm, 64.77 mm): Symbol U1 Pin 9 [g, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(90.17 mm, 64.77 mm): Symbol U1 Pin 9 [g, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(90.17 mm, 67.31 mm): Symbol U1 Pin 2 [DP, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(90.17 mm, 67.31 mm): Symbol U1 Pin 2 [DP, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(64.77 mm, 92.71 mm): Symbol U5 Pin 6 [QC, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(39.37 mm, 107.95 mm): Symbol U5 Pin 4 [DOWN, Input, Clock]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(39.37 mm, 107.95 mm): Symbol U5 Pin 4 [DOWN, Input, Clock]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(64.77 mm, 95.25 mm): Symbol U5 Pin 7 [QD, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(39.37 mm, 110.49 mm): Symbol U5 Pin 14 [CLR, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(39.37 mm, 110.49 mm): Symbol U5 Pin 14 [CLR, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(64.77 mm, 100.33 mm): Symbol U5 Pin 12 [~{CO}, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(64.77 mm, 105.41 mm): Symbol U5 Pin 13 [~{BO}, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(52.07 mm, 118.11 mm): Symbol U5 Pin 8 [GND, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(52.07 mm, 118.11 mm): Symbol U5 Pin 8 [GND, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(115.57 mm, 64.77 mm): Symbol U1 Pin 10 [CA_D1, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(115.57 mm, 64.77 mm): Symbol U1 Pin 10 [CA_D1, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(115.57 mm, 67.31 mm): Symbol U1 Pin 5 [CA_D2, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(115.57 mm, 67.31 mm): Symbol U1 Pin 5 [CA_D2, Input, Line]
+[missing_input_pin]: Symbol U3 has input pins in units [ B, C, D, . ] that are not placed.
+    ; warning
+    @(26.67 mm, 77.47 mm): Symbol U3 [74HC14]
+[missing_unit]: Symbol U3 has unplaced units [ B, C, D, . ]
+    ; warning
+    @(26.67 mm, 77.47 mm): Symbol U3 [74HC14]
+[missing_input_pin]: Symbol U2 has input pins in units [ B, C, D, . ] that are not placed.
+    ; warning
+    @(52.07 mm, 77.47 mm): Symbol U2 [74HC14]
+[missing_unit]: Symbol U2 has unplaced units [ B, C, D, . ]
+    ; warning
+    @(52.07 mm, 77.47 mm): Symbol U2 [74HC14]
+
+ ** ERC messages: 84  Errors 80  Warnings 4

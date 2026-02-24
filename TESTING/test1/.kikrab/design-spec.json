@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "assembly": {
+    "passives": "SMD",
+    "ics": "DIP",
+    "transistors": "TO-92"
+  },
+  "power": {
+    "vcc": 3.3,
+    "usbC": {
+      "enabled": true,
+      "powerOnly": true,
+      "addCcPulldowns": true
+    }
+  },
+  "ui": {
+    "useExistingDisplay": true,
+    "multiplex": "Force",
+    "useDecimalPoint": false
+  },
+  "buttons": {
+    "wiring": "PullupToVcc_ButtonToGnd",
+    "debounce": "SchmittRc"
+  },
+  "behavior": {
+    "reset": "None"
+  },
+  "constraints": {
+    "noMcu": true
+  }
+}
