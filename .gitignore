@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Test output
+coverage/
+.vitest/
+
+# TypeScript and tooling caches
+*.tsbuildinfo
+.tsup/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local workspace scratch / generated artifacts
+opencode/
+scratchdir/
+*.tgz
+*.rpt
+*-erc.json
+nul
